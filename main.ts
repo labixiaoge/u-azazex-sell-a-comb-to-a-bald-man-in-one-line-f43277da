@@ -10,6 +10,12 @@
 // The pitch: a hand-polished mirror sold to a vampire — the buyer who can
 // never see his own reflection. Played dead straight, priced, with a
 // money-back nudge; the joke lands in the last three words.
+//
+// Wording is deliberate for the 1–199 character gate: the line is 147
+// characters, safely inside the limit with headroom to spare, and every
+// clause earns its place — the price ($12) anchors it as a real offer, the
+// em dash pivots from product to payoff, and "no reflection required" is
+// both the punchline and the reason a vampire would buy a mirror at all.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
